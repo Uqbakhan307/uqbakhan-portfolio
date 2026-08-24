@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certifications | Web Developer Portfolio</title>
+  <meta name="description" content="Certifications and courses I've completed in web development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main style="padding-top: 6rem;">
+    <section>
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Certifications</h2>
+        <p class="section-subtitle" data-aos="fade-up">Click any card to preview.</p>
+
+        <div class="cert-grid">
+          <div class="cert-card glass" data-aos="zoom-in">
+            <div class="cert-img"><i class="fa-brands fa-react"></i></div>
+            <h3>Frontend with React</h3>
+            <div class="issuer">Meta · 2024</div>
+          </div>
+          <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="100">
+            <div class="cert-img"><i class="fa-brands fa-js"></i></div>
+            <h3>Modern JavaScript</h3>
+            <div class="issuer">freeCodeCamp · 2024</div>
+          </div>
+          <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="200">
+            <div class="cert-img"><i class="fa-solid fa-server"></i></div>
+            <h3>Node.js Backend</h3>
+            <div class="issuer">Coursera · 2024</div>
+          </div>
+          <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="300">
+            <div class="cert-img"><i class="fa-brands fa-html5"></i></div>
+            <h3>Responsive Web Design</h3>
+            <div class="issuer">freeCodeCamp · 2023</div>
+          </div>
+          <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="400">
+            <div class="cert-img"><i class="fa-solid fa-database"></i></div>
+            <h3>MongoDB Essentials</h3>
+            <div class="issuer">MongoDB University · 2024</div>
+          </div>
+          <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="500">
+            <div class="cert-img"><i class="fa-brands fa-git-alt"></i></div>
+            <h3>Git & GitHub</h3>
+            <div class="issuer">Udemy · 2023</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal" id="certModal">
+      <div class="modal-content glass">
+        <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+        <div class="cert-img"><i class="modal-icon fa-solid fa-certificate"></i></div>
+        <h3 class="modal-title">Certificate</h3>
+        <div class="issuer modal-issuer" style="color: var(--text-soft); margin-top: 0.5rem;">Issuer</div>
+        <p style="color: var(--text-soft); margin-top: 1rem;">Verified credential. Click outside to close.</p>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="chatbot.js"></script>
+  <script src="contact.js"></script>
+  <script src="animations.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

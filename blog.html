@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | Web Developer Portfolio</title>
+  <meta name="description" content="Articles and notes on web development, design, and learning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main style="padding-top: 6rem;">
+    <section>
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Blog</h2>
+        <p class="section-subtitle" data-aos="fade-up">Thoughts on web development and design.</p>
+
+        <div class="blog-toolbar" data-aos="fade-up">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input id="blogSearch" type="text" placeholder="Search articles..." />
+          </div>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card glass" data-aos="fade-up">
+            <div class="thumb"><i class="fa-brands fa-react"></i></div>
+            <div class="body">
+              <div class="meta">Frontend · Jan 12, 2025</div>
+              <h3>Mastering React Hooks in 2025</h3>
+              <p>A practical guide to useState, useEffect and custom hooks for cleaner components.</p>
+              <a class="read-more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card glass" data-aos="fade-up" data-aos-delay="100">
+            <div class="thumb"><i class="fa-solid fa-palette"></i></div>
+            <div class="body">
+              <div class="meta">Design · Dec 28, 2024</div>
+              <h3>Glassmorphism Done Right</h3>
+              <p>How to use glass effects without hurting readability or performance.</p>
+              <a class="read-more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card glass" data-aos="fade-up" data-aos-delay="200">
+            <div class="thumb"><i class="fa-solid fa-gauge-high"></i></div>
+            <div class="body">
+              <div class="meta">Performance · Dec 5, 2024</div>
+              <h3>10 Web Performance Wins</h3>
+              <p>Small changes that dramatically improve loading speed and Core Web Vitals.</p>
+              <a class="read-more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card glass" data-aos="fade-up">
+            <div class="thumb"><i class="fa-solid fa-code"></i></div>
+            <div class="body">
+              <div class="meta">JavaScript · Nov 18, 2024</div>
+              <h3>Async/Await Patterns</h3>
+              <p>Cleaner async code with practical real-world examples and pitfalls to avoid.</p>
+              <a class="read-more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card glass" data-aos="fade-up" data-aos-delay="100">
+            <div class="thumb"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div class="body">
+              <div class="meta">Responsive · Oct 22, 2024</div>
+              <h3>CSS Container Queries</h3>
+              <p>The future of responsive design — and why you should use them now.</p>
+              <a class="read-more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card glass" data-aos="fade-up" data-aos-delay="200">
+            <div class="thumb"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="body">
+              <div class="meta">Career · Oct 1, 2024</div>
+              <h3>My Journey as a CS Student</h3>
+              <p>Lessons learned from coding while studying — and how to stay consistent.</p>
+              <a class="read-more" href="#">Read more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="chatbot.js"></script>
+  <script src="contact.js"></script>
+  <script src="animations.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

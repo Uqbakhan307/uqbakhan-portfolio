@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills | Web Developer Portfolio</title>
+  <meta name="description" content="My technical skills — frontend, backend, databases and tools." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <!-- shared SVG gradient for circular skills -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="circGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0E8A9A" />
+        <stop offset="100%" stop-color="#20D9FF" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <main style="padding-top: 6rem;">
+    <section>
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">My Skills</h2>
+        <p class="section-subtitle" data-aos="fade-up">Technologies I work with daily.</p>
+
+        <div class="skill-categories">
+          <div class="skill-cat glass" data-aos="fade-up">
+            <h3><i class="fa-solid fa-paintbrush"></i> Frontend</h3>
+            <div class="skill-bar"><div class="label"><span>HTML5</span><span>95%</span></div><div class="bar-track"><div class="bar-fill" data-pct="95"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>CSS3</span><span>92%</span></div><div class="bar-track"><div class="bar-fill" data-pct="92"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>JavaScript</span><span>88%</span></div><div class="bar-track"><div class="bar-fill" data-pct="88"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>Firebase</span><span>85%</span></div><div class="bar-track"><div class="bar-fill" data-pct="85"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>Tailwind CSS</span><span>90%</span></div><div class="bar-track"><div class="bar-fill" data-pct="90"></div></div></div>
+          </div>
+
+          <!-- <div class="skill-cat glass" data-aos="fade-up" data-aos-delay="100">
+            <h3><i class="fa-solid fa-server"></i> Backend</h3>
+            <div class="skill-bar"><div class="label"><span>Node.js</span><span>78%</span></div><div class="bar-track"><div class="bar-fill" data-pct="78"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>Express.js</span><span>75%</span></div><div class="bar-track"><div class="bar-fill" data-pct="75"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>REST APIs</span><span>80%</span></div><div class="bar-track"><div class="bar-fill" data-pct="80"></div></div></div>
+          </div> -->
+
+          <div class="skill-cat glass" data-aos="fade-up" data-aos-delay="200">
+            <h3><i class="fa-solid fa-database"></i> SEO based work</h3>
+            <div class="skill-bar"><div class="label"><span>BackLink Building</span><span>98%</span></div><div class="bar-track"><div class="bar-fill" data-pct="98"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>Business Listing</span><span>89%</span></div><div class="bar-track"><div class="bar-fill" data-pct="89"></div></div></div>
+          </div>
+
+          <div class="skill-cat glass" data-aos="fade-up" data-aos-delay="300">
+            <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools</h3>
+            <div class="skill-bar"><div class="label"><span>Git</span><span>88%</span></div><div class="bar-track"><div class="bar-fill" data-pct="88"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>GitHub</span><span>90%</span></div><div class="bar-track"><div class="bar-fill" data-pct="90"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>VS Code</span><span>95%</span></div><div class="bar-track"><div class="bar-fill" data-pct="95"></div></div></div>
+             <div class="skill-bar"><div class="label"><span>AI Tools</span><span>95%</span></div><div class="bar-track"><div class="bar-fill" data-pct="95"></div></div></div>
+            <div class="skill-bar"><div class="label"><span>Figma</span><span>70%</span></div><div class="bar-track"><div class="bar-fill" data-pct="70"></div></div></div>
+          </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 5rem;" data-aos="fade-up">Core Strengths</h2>
+        <div class="circular-skills">
+          
+          <div class="circle-skill" data-aos="zoom-in">
+            <div class="wrap">
+              <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="54"/><circle class="progress" cx="60" cy="60" r="54" data-pct="90"/></svg>
+              <div class="pct">90%</div>
+            </div>
+            <div class="name">UI Design</div>
+          </div>
+          <div class="circle-skill" data-aos="zoom-in" data-aos-delay="100">
+            <div class="wrap">
+              <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="54"/><circle class="progress" cx="60" cy="60" r="54" data-pct="85"/></svg>
+              <div class="pct">85%</div>
+            </div>
+            <div class="name">Problem Solving</div>
+          </div>
+          <div class="circle-skill" data-aos="zoom-in" data-aos-delay="200">
+            <div class="wrap">
+              <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="54"/><circle class="progress" cx="60" cy="60" r="54" data-pct="92"/></svg>
+              <div class="pct">92%</div>
+            </div>
+            <div class="name">Responsive Design</div>
+          </div>
+          <div class="circle-skill" data-aos="zoom-in" data-aos-delay="300">
+            <div class="wrap">
+              <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="54"/><circle class="progress" cx="60" cy="60" r="54" data-pct="88"/></svg>
+              <div class="pct">88%</div>
+            </div>
+            <div class="name">Clean Code</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="chatbot.js"></script>
+  <script src="contact.js"></script>
+  <script src="animations.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
